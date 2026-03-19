@@ -1,0 +1,566 @@
+fileFormatVersion: 2
+guid: dc6c3c9a6f740e048a74d2e2e46282cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7014132738885664084
+    second: mover dpad_0
+  - first:
+      213: -706429249613723407
+    second: mover dpad_1
+  - first:
+      213: -81356950953937348
+    second: mover dpad_2
+  - first:
+      213: -7861886513720212006
+    second: mover dpad_3
+  - first:
+      213: -1880499221486288582
+    second: mover dpad_4
+  - first:
+      213: 378716873931352174
+    second: mover dpad_5
+  - first:
+      213: -8279659977722123827
+    second: mover dpad_6
+  - first:
+      213: -3360397090449932402
+    second: mover dpad_7
+  - first:
+      213: 8711419220299336502
+    second: mover dpad_8
+  - first:
+      213: 6807049608177804737
+    second: mover dpad_9
+  - first:
+      213: 2988149931355559422
+    second: mover dpad_10
+  - first:
+      213: -570975553948991220
+    second: mover dpad_11
+  - first:
+      213: -2391210378896257449
+    second: mover dpad_12
+  - first:
+      213: 1052488081686546696
+    second: mover dpad_13
+  - first:
+      213: 8841670388578299279
+    second: mover dpad_14
+  - first:
+      213: -7923190500750215637
+    second: mover dpad_15
+  - first:
+      213: 6321398314078965718
+    second: mover dpad_16
+  - first:
+      213: -5340553664269537975
+    second: mover dpad_17
+  - first:
+      213: -2500052225281534558
+    second: mover dpad_18
+  - first:
+      213: -8589632200759013990
+    second: mover dpad_19
+  - first:
+      213: -5468645143139953318
+    second: mover dpad_20
+  - first:
+      213: -8043205529863276369
+    second: mover dpad_21
+  - first:
+      213: 3231785067754396628
+    second: mover dpad_22
+  - first:
+      213: -2120904806825593726
+    second: mover dpad_23
+  - first:
+      213: -7678743657719707706
+    second: mover dpad_24
+  - first:
+      213: -2415989000920127757
+    second: mover dpad_25
+  - first:
+      213: -2061365316752687080
+    second: mover dpad_26
+  - first:
+      213: 7172486672520927910
+    second: mover dpad_27
+  - first:
+      213: 4797486177411443044
+    second: mover dpad_28
+  - first:
+      213: 5266670390688824759
+    second: mover dpad_29
+  - first:
+      213: 3348888111840067733
+    second: mover dpad_30
+  - first:
+      213: 8286109788711754617
+    second: mover dpad_31
+  - first:
+      213: -7981537185970015474
+    second: mover dpad_32
+  - first:
+      213: 1117308935658192585
+    second: mover dpad_33
+  - first:
+      213: 2220105821849507633
+    second: mover dpad_34
+  - first:
+      213: 259165351363336509
+    second: mover dpad_35
+  - first:
+      213: -2116230659880547353
+    second: mover dpad_36
+  - first:
+      213: -6227489104481545816
+    second: mover dpad_37
+  - first:
+      213: -4319009187752720386
+    second: mover dpad_38
+  - first:
+      213: 8218828964356824626
+    second: mover dpad_39
+  - first:
+      213: 2804157783416483583
+    second: mover dpad_40
+  - first:
+      213: 3830401804897946716
+    second: mover dpad_41
+  - first:
+      213: 6142926093408766857
+    second: mover dpad_42
+  - first:
+      213: -3961631679493974241
+    second: mover dpad_43
+  - first:
+      213: -5697937490961325130
+    second: mover dpad_44
+  - first:
+      213: -5065413927309085351
+    second: mover dpad_45
+  - first:
+      213: 2526027435821081006
+    second: mover dpad_46
+  - first:
+      213: -1416054370411255471
+    second: mover dpad_47
+  - first:
+      213: -1106262574969822511
+    second: mover dpad_48
+  - first:
+      213: -1154007789086575920
+    second: mover dpad_49
+  - first:
+      213: -3961654174121252807
+    second: mover dpad_50
+  - first:
+      213: 3409204782311630547
+    second: mover dpad_51
+  - first:
+      213: 1855349976630570998
+    second: mover dpad_52
+  - first:
+      213: -45611238462759084
+    second: mover dpad_53
+  - first:
+      213: -7516322016726676244
+    second: mover dpad_54
+  - first:
+      213: -4381977264853599210
+    second: mover dpad_55
+  - first:
+      213: 7254059709198069393
+    second: mover dpad_56
+  - first:
+      213: 4913360998363114026
+    second: mover dpad_57
+  - first:
+      213: 1919295163153905396
+    second: mover dpad_58
+  - first:
+      213: 3479827734951252422
+    second: mover dpad_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mover dpad_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2484bbf6bc8ae90800000000000000
+      internalID: -7014132738885664084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f804dd17524236f0800000000000000
+      internalID: -706429249613723407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aaf0f9df6d3736499158d855bc6776f
+      internalID: -81356950953937348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d3f83c5c2badef4ea3c11bd67d5208e
+      internalID: -7861886513720212006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42140fb76b09bde4a8f0e207af2d2e1d
+      internalID: -1880499221486288582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d4eb286e27ec84cbf8c5f85856cf93
+      internalID: 378716873931352174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe478020d9fea72468c2ec8c76f414e7
+      internalID: -8279659977722123827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c32db7ba6a8e6a14fa9d687cccab6a2b
+      internalID: -3360397090449932402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2236ab7195c96a44aa5779a69fe2a2f0
+      internalID: 8711419220299336502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mover dpad_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69829a8334472ac4bacddf2d2f3f0be1
+      internalID: 6807049608177804737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ee0d69c92c594434797dd4781a49ede5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mover dpad_0: -7014132738885664084
+      mover dpad_1: -706429249613723407
+      mover dpad_2: -81356950953937348
+      mover dpad_3: -7861886513720212006
+      mover dpad_4: -1880499221486288582
+      mover dpad_5: 378716873931352174
+      mover dpad_6: -8279659977722123827
+      mover dpad_7: -3360397090449932402
+      mover dpad_8: 8711419220299336502
+      mover dpad_9: 6807049608177804737
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

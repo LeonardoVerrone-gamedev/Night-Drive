@@ -1,0 +1,1573 @@
+fileFormatVersion: 2
+guid: 39ad8cf69e3283d4685268662ed8af68
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8367258173442612201
+    second: 192 racetrack Divided_0
+  - first:
+      213: 6506906645871805052
+    second: 192 racetrack Divided_1
+  - first:
+      213: -2288415281939274698
+    second: 192 racetrack Divided_2
+  - first:
+      213: 3001105770212993003
+    second: 192 racetrack Divided_3
+  - first:
+      213: 1364137051629594087
+    second: 192 racetrack Divided_4
+  - first:
+      213: -7682215577858931553
+    second: 192 racetrack Divided_5
+  - first:
+      213: 3925671300277304642
+    second: 192 racetrack Divided_6
+  - first:
+      213: 2969550397476466361
+    second: 192 racetrack Divided_7
+  - first:
+      213: 1426730187734957516
+    second: 192 racetrack Divided_8
+  - first:
+      213: -2837985967899930559
+    second: 192 racetrack Divided_9
+  - first:
+      213: 212257844919278464
+    second: 192 racetrack Divided_10
+  - first:
+      213: -4636436837174025464
+    second: 192 racetrack Divided_11
+  - first:
+      213: 3463988481403736156
+    second: 192 racetrack Divided_12
+  - first:
+      213: -2614054125600104736
+    second: 192 racetrack Divided_13
+  - first:
+      213: 8638580684829896041
+    second: 192 racetrack Divided_14
+  - first:
+      213: -3434599316779154341
+    second: 192 racetrack Divided_15
+  - first:
+      213: 6698470747743084329
+    second: 192 racetrack Divided_16
+  - first:
+      213: 8778424013840556955
+    second: 192 racetrack Divided_17
+  - first:
+      213: 5581925111928473812
+    second: 192 racetrack Divided_18
+  - first:
+      213: -7081969308987158294
+    second: 192 racetrack Divided_19
+  - first:
+      213: -8600619496614110986
+    second: 192 racetrack Divided_20
+  - first:
+      213: 8909950698766032601
+    second: 192 racetrack Divided_21
+  - first:
+      213: 1210362620499522761
+    second: 192 racetrack Divided_22
+  - first:
+      213: 473225455812694207
+    second: 192 racetrack Divided_23
+  - first:
+      213: 7116035058969673656
+    second: 192 racetrack Divided_24
+  - first:
+      213: 4959020411101456068
+    second: 192 racetrack Divided_25
+  - first:
+      213: -5618674844408225436
+    second: 192 racetrack Divided_26
+  - first:
+      213: 1753029476669899818
+    second: 192 racetrack Divided_27
+  - first:
+      213: 762298607798593546
+    second: 192 racetrack Divided_28
+  - first:
+      213: -7779720858709282927
+    second: 192 racetrack Divided_29
+  - first:
+      213: 2013235105769633551
+    second: 192 racetrack Divided_30
+  - first:
+      213: -5744471686561339488
+    second: 192 racetrack Divided_31
+  - first:
+      213: 5473634492991011340
+    second: 192 racetrack Divided_32
+  - first:
+      213: -6529714241434446646
+    second: 192 racetrack Divided_33
+  - first:
+      213: 2270062104851259121
+    second: 192 racetrack Divided_34
+  - first:
+      213: -729753267043318845
+    second: 192 racetrack Divided_35
+  - first:
+      213: 2443957383327571351
+    second: 192 racetrack Divided_36
+  - first:
+      213: 1781692885843885516
+    second: 192 racetrack Divided_37
+  - first:
+      213: -330734304947339576
+    second: 192 racetrack Divided_38
+  - first:
+      213: 7052077877166206539
+    second: 192 racetrack Divided_39
+  - first:
+      213: -3575194885979327315
+    second: 192 racetrack Divided_40
+  - first:
+      213: 8719802484741213987
+    second: 192 racetrack Divided_41
+  - first:
+      213: 1617434414896345300
+    second: 192 racetrack Divided_42
+  - first:
+      213: 452762061401292615
+    second: 192 racetrack Divided_43
+  - first:
+      213: -8413346685432675221
+    second: 192 racetrack Divided_44
+  - first:
+      213: 8167106731690121342
+    second: 192 racetrack Divided_45
+  - first:
+      213: -3794604689453608830
+    second: 192 racetrack Divided_46
+  - first:
+      213: 952733693928107204
+    second: 192 racetrack Divided_47
+  - first:
+      213: -719681018572651393
+    second: 192 racetrack Divided_48
+  - first:
+      213: 5987872224114828317
+    second: 192 racetrack Divided_49
+  - first:
+      213: 6628741310487846719
+    second: 192 racetrack Divided_50
+  - first:
+      213: 2032497428339391185
+    second: 192 racetrack Divided_51
+  - first:
+      213: -6132466700471369890
+    second: 192 racetrack Divided_52
+  - first:
+      213: -5505681584319086182
+    second: 192 racetrack Divided_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 192 racetrack Divided_0
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1787
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71428fbd50781eb80800000000000000
+      internalID: -8367258173442612201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_1
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1787
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7241dd8e1d2d4a50800000000000000
+      internalID: 6506906645871805052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_2
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1955
+        width: 99
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6342f65fc6aed30e0800000000000000
+      internalID: -2288415281939274698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_3
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 1876
+        width: 194
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7abe62cc116a920800000000000000
+      internalID: 3001105770212993003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_4
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1835
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5a453cb636ee210800000000000000
+      internalID: 1364137051629594087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_5
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1835
+        width: 194
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f940fb152a9436590800000000000000
+      internalID: -7682215577858931553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_6
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 1865
+        width: 118
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d79fd9f39ca7630800000000000000
+      internalID: 3925671300277304642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_7
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1559
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be64386a56f53920800000000000000
+      internalID: 2969550397476466361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_8
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1559
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdb44eeb83ccc310800000000000000
+      internalID: 1426730187734957516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_9
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1559
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14018c96cc27d98d0800000000000000
+      internalID: -2837985967899930559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_10
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1559
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b1437a26712f200800000000000000
+      internalID: 212257844919278464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_11
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1559
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803e4b0f24118afb0800000000000000
+      internalID: -4636436837174025464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_12
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 1631
+        width: 112
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c505d1cbb2f821030800000000000000
+      internalID: 3463988481403736156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_13
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 1631
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee16f36f9309bbd0800000000000000
+      internalID: -2614054125600104736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_14
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 1631
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d26da1d5762e770800000000000000
+      internalID: 8638580684829896041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_15
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1355
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5444916e1ad550d0800000000000000
+      internalID: -3434599316779154341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1355
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f5291b7afb5fc50800000000000000
+      internalID: 6698470747743084329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_17
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1355
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93a9b8612a33d970800000000000000
+      internalID: 8778424013840556955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_18
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1355
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d84453a05bf67d40800000000000000
+      internalID: 5581925111928473812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_19
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1355
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae01a937f6ac7bd90800000000000000
+      internalID: -7081969308987158294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_20
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 1223
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f85408c22674a880800000000000000
+      internalID: -8600619496614110986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_21
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 1223
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de513e14f086ab70800000000000000
+      internalID: 8909950698766032601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_22
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1151
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4f84cf3621cc010800000000000000
+      internalID: 1210362620499522761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_23
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 1151
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb053687b0c319600800000000000000
+      internalID: 473225455812694207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_24
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 1151
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bffc1b0f2c31c260800000000000000
+      internalID: 7116035058969673656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_25
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1151
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c62d953acaf1d440800000000000000
+      internalID: 4959020411101456068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_26
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1151
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461ef9e7ff47602b0800000000000000
+      internalID: -5618674844408225436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_27
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 995
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24c2b56503045810800000000000000
+      internalID: 1753029476669899818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_28
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 971
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a082c928b8a349a00800000000000000
+      internalID: 762298607798593546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_29
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 947
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fafe40911e80490800000000000000
+      internalID: -7779720858709282927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_30
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 947
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07beb089a270fb10800000000000000
+      internalID: 2013235105769633551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_31
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 947
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7e834cf698740b0800000000000000
+      internalID: -5744471686561339488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_32
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 947
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0afd01229146fb40800000000000000
+      internalID: 5473634492991011340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_33
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 947
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac49d7a4e7bc165a0800000000000000
+      internalID: -6529714241434446646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_34
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 757
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe1cb10571e08f10800000000000000
+      internalID: 2270062104851259121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_35
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 755
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3c33025456fd5f0800000000000000
+      internalID: -729753267043318845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_36
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 599
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dde6f9a4eaae120800000000000000
+      internalID: 2443957383327571351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_37
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 599
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdb0976d38d9b810800000000000000
+      internalID: 1781692885843885516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_38
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 599
+        width: 194
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cef396e6eef86bf0800000000000000
+      internalID: -330734304947339576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_39
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 719
+        width: 218
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ee1ec37730ed160800000000000000
+      internalID: 7052077877166206539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_40
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 719
+        width: 218
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4b862813b526ec0800000000000000
+      internalID: -3575194885979327315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_41
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 527
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f819e0926f20970800000000000000
+      internalID: 8719802484741213987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_42
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 503
+        width: 242
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d07363e708427610800000000000000
+      internalID: 1617434414896345300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_43
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 275
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ff89d22b8884600800000000000000
+      internalID: 452762061401292615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_44
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 275
+        width: 314
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b644392f3c9cd3b80800000000000000
+      internalID: -8413346685432675221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_45
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 491
+        width: 218
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7857112d44675170800000000000000
+      internalID: 8167106731690121342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_46
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 491
+        width: 218
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280161eb32bd65bc0800000000000000
+      internalID: -3794604689453608830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_47
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 299
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc61203f3ac83d00800000000000000
+      internalID: 952733693928107204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_48
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 299
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74c2683ded2306f0800000000000000
+      internalID: -719681018572651393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_49
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 287
+        width: 290
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14eace0012391350800000000000000
+      internalID: 5987872224114828317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_50
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 47
+        width: 206
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fd59fe9150efb50800000000000000
+      internalID: 6628741310487846719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_51
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 47
+        width: 206
+        height: 410
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da701774a1e43c10800000000000000
+      internalID: 2032497428339391185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_52
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 410
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ffd71f60a15eaa0800000000000000
+      internalID: -6132466700471369890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 192 racetrack Divided_53
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 47
+        width: 410
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a914048f4c3e793b0800000000000000
+      internalID: -5505681584319086182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      192 racetrack Divided_0: -8367258173442612201
+      192 racetrack Divided_1: 6506906645871805052
+      192 racetrack Divided_10: 212257844919278464
+      192 racetrack Divided_11: -4636436837174025464
+      192 racetrack Divided_12: 3463988481403736156
+      192 racetrack Divided_13: -2614054125600104736
+      192 racetrack Divided_14: 8638580684829896041
+      192 racetrack Divided_15: -3434599316779154341
+      192 racetrack Divided_16: 6698470747743084329
+      192 racetrack Divided_17: 8778424013840556955
+      192 racetrack Divided_18: 5581925111928473812
+      192 racetrack Divided_19: -7081969308987158294
+      192 racetrack Divided_2: -2288415281939274698
+      192 racetrack Divided_20: -8600619496614110986
+      192 racetrack Divided_21: 8909950698766032601
+      192 racetrack Divided_22: 1210362620499522761
+      192 racetrack Divided_23: 473225455812694207
+      192 racetrack Divided_24: 7116035058969673656
+      192 racetrack Divided_25: 4959020411101456068
+      192 racetrack Divided_26: -5618674844408225436
+      192 racetrack Divided_27: 1753029476669899818
+      192 racetrack Divided_28: 762298607798593546
+      192 racetrack Divided_29: -7779720858709282927
+      192 racetrack Divided_3: 3001105770212993003
+      192 racetrack Divided_30: 2013235105769633551
+      192 racetrack Divided_31: -5744471686561339488
+      192 racetrack Divided_32: 5473634492991011340
+      192 racetrack Divided_33: -6529714241434446646
+      192 racetrack Divided_34: 2270062104851259121
+      192 racetrack Divided_35: -729753267043318845
+      192 racetrack Divided_36: 2443957383327571351
+      192 racetrack Divided_37: 1781692885843885516
+      192 racetrack Divided_38: -330734304947339576
+      192 racetrack Divided_39: 7052077877166206539
+      192 racetrack Divided_4: 1364137051629594087
+      192 racetrack Divided_40: -3575194885979327315
+      192 racetrack Divided_41: 8719802484741213987
+      192 racetrack Divided_42: 1617434414896345300
+      192 racetrack Divided_43: 452762061401292615
+      192 racetrack Divided_44: -8413346685432675221
+      192 racetrack Divided_45: 8167106731690121342
+      192 racetrack Divided_46: -3794604689453608830
+      192 racetrack Divided_47: 952733693928107204
+      192 racetrack Divided_48: -719681018572651393
+      192 racetrack Divided_49: 5987872224114828317
+      192 racetrack Divided_5: -7682215577858931553
+      192 racetrack Divided_50: 6628741310487846719
+      192 racetrack Divided_51: 2032497428339391185
+      192 racetrack Divided_52: -6132466700471369890
+      192 racetrack Divided_53: -5505681584319086182
+      192 racetrack Divided_6: 3925671300277304642
+      192 racetrack Divided_7: 2969550397476466361
+      192 racetrack Divided_8: 1426730187734957516
+      192 racetrack Divided_9: -2837985967899930559
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
